@@ -1,25 +1,20 @@
 # [NeurIPS 2026] Overcoming Kernel Redundancy for Scaling Logic Gate Networks
 
-### [Overcoming Kernel Redundancy for Scaling Logic Gate Networks](https://arxiv.org/abs/2610.01069)
+### [Paper](https://arxiv.org/abs/2610.01069)
 
-**Sejin Park**, Hongjae Lee, Changwoo Han, Seung-Won Jung  
+**Sejin Park**, Hongjae Lee, Changwoo Han, Seung-Won Jung
+
 Conference on Neural Information Processing Systems (**NeurIPS 2026**)
 
----
+## Function-aware Tree Edit Distance (TED)
 
-This repository currently provides the implementation of the **function-aware Tree Edit Distance (TED)** used in our paper to analyze kernel diversity in logic gate networks.
+This repository provides the implementation of the
+function-aware Tree Edit Distance (TED) introduced
+in our paper.
 
-## Logic Tree Edit Distance
+The metric quantifies the functional diversity of
+logic kernels by comparing the truth-table outputs
+of corresponding Boolean gates.
 
-The proposed metric measures the functional diversity of logic kernels by comparing the truth-table outputs of corresponding Boolean gates within logic trees.
-
-The analysis script provides:
-
-- **Mean TED**
-- **Normalized Mean TED**
-
-Higher TED values indicate greater functional diversity among logic kernels.
-
-## Code Availability
-
-The TED analysis code is currently available. The training and inference code for EDLK is temporarily unavailable.
+The implementation is available in
+`analyze_logic_ted.py`.
