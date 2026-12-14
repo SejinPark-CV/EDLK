@@ -23,9 +23,3 @@ Higher TED values indicate greater functional diversity among logic kernels.
 ## Code Availability
 
 The TED analysis code is currently available. The training and inference code for EDLK is temporarily unavailable.
-
-## Citation
-
-If you find our work useful, please cite:
-
-Park et al., *Overcoming Kernel Redundancy for Scaling Logic Gate Networks*, NeurIPS 2026.
